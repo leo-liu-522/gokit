@@ -1,0 +1,13 @@
+# binaries & test artifacts
+bin/
+*.test
+*.out
+*.prof
+coverage.*
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+# env
+.env
