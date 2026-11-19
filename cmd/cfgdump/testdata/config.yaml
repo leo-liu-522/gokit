@@ -1,0 +1,9 @@
+name: demo
+server:
+  host: 0.0.0.0
+  port: 8080
+  tls:
+    enabled: true
+tags:
+  - a
+  - b
